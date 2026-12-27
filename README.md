@@ -359,6 +359,16 @@ if let premium = offerings.offering(identifier: "premium") {
 
 See the RevenueCat [Paywalls](https://www.revenuecat.com/docs/tools/paywalls) documentation for information on designing and configuring paywall templates in the RevenueCat dashboard.
 
+### Customer Center
+
+`RCFuseCustomerCenter` presents RevenueCat's [Customer Center](https://www.revenuecat.com/docs/tools/customer-center) on iOS and Android. RevenueCat doesn't support it on macOS, where the view is empty.
+
+```swift
+.sheet(isPresented: $showCustomerCenter) {
+    RCFuseCustomerCenter { showCustomerCenter = false }
+}
+```
+
 ## API Reference
 
 ### RevenueCatFuse
